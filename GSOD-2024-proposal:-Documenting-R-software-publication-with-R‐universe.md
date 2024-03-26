@@ -1,4 +1,4 @@
-## About your organization
+## About your organization
 
 [rOpenSci](https://ropensci.org/) is a community of developers, researchers, and data scientists who support open scientific practices through developing technical and community project for automated building, testing, and dissemination of packages, a large library of community-driven software packages for scientific data workflows, a software peer-review process, package development documentation, and programs for co-working and mentoring. We are a community-driven organization, with a core team of developers and a large group of contributors. rOpenSci was founded in 2011. We are a fiscally sponsored project of NumFOCUS, a 501(c)(3) nonprofit organization in the United States.
 
