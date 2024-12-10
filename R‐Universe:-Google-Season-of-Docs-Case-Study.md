@@ -57,7 +57,7 @@ Our only planned deliverable was the documenation site, https://docs.r-universe.
 
 During the process of the project, we decided to incorporate an interactive tour into the core R-Universe site to provide another form of entry-level documentation.  All R-Universe package pages now include a guided tour making use of https://introjs.com.
 
-![Animated GIF showing interactive R-Universe tour](tour.gif)
+![Animated GIF showing interactive R-Universe tour](https://raw.githubusercontent.com/r-universe-org/gsod-2024/main/tour.gif)
 
 We also developed a workkflow for programmatically geneterating the screenshots that we include in our documentation. This ensures that when documentation is auto-built, changes to the site layout and style remain up-to-date automatically. We published a guide to this workflow on our blog: https://ropensci.org/blog/2024/09/10/script-screenshots/
 
