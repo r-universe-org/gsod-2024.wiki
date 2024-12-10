@@ -1,5 +1,3 @@
-# R-Universe: Google Season of Docs Case Study
-
 Organization or Project Name: rOpenSci's R-Universe
 
 Season of Docs Link: https://github.com/r-universe-org/gsod-2024/wiki/GSOD-2024-proposal:-Documenting-R-software-publication-with-R‐universe
